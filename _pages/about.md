@@ -13,7 +13,18 @@ My name is Joan Llobera. Here you can find resources on my work and my hobbies.
 
 ### Research
 
-I am a Virtual Reality scientist. My research combines software engineering and behavioural experiments. Recently I have been working on bringing Physics-based Character Animation to Virtual Reality. A list of papers can be found [here](https://scholar.google.com/citations?user=JOml1uEAAAAJ&hl=en){:target="_blank"}.
+I am an electrical engineer and cognitive scientist specialized on body awareness, body-centred interaction, and embodied attention.
+
+ My research combines virtual reality, machine learning, different interactive character animation techniques, and behavioral experiments. My human studies often use innovative methods for experimental design and evaluation, and sometimes use brain imaging. 
+
+ Recently, my work has focused on two topics:
+
+* Studying attention in space. For example, see <a href="https://joanllobera.github.io/attention-vr/" target="_blank" title="Attention in VR">this study</a>.
+
+* Bringing Physics-based Character Animation to Virtual Reality. For example, see <a href="https://artanim-foundation.github.io/artanim-playground/" target="_blank" title="Physics controllers in VR">this study</a>.
+
+
+A list of papers can be found [here](https://scholar.google.com/citations?user=JOml1uEAAAAJ&hl=en){:target="_blank"}.
 
 
 
@@ -41,13 +52,21 @@ In 2021 I taught a course on physics-based character animation at SIGGRAPH, the 
 
 ### Open Software projects
 
-I have contributed to two significant software projects in the past.
 
 
+* An implementation of Behaviour Networks for Unity3D can be found on [this repository](https://github.com/joanllobera/simple-behaviour-networks){:target="_blank"}.
 
-* A framework to create Physics-based Interactive Characters in Unity3D. A first version in Physx called [Marathon Environments](https://joanllobera.github.io/marathon-envs){:target="_blank"}. Later, it  was succeded by [Modular Agents](https://github.com/Balint-H/modular-agents){:target="_blank"}  a more mature framework based on MuJoCo, developed with Balint Hodossy.
+* A pipeline to train physics controllers for VR characters in a graphics card, and render them  in Unity3D and WebVR can be found on <a href="https://artanim-foundation.github.io/artanim-playground/" target="_blank" title="Physics controllers in VR">this repository</a>.
 
-* An implementation of Behaviour Networks for Unity3D can be found [on this repository](https://github.com/joanllobera/simple-behaviour-networks){:target="_blank"}.
+
+Legacy projects that helped to achieve this include a first version in Physx called [Marathon Environments](https://joanllobera.github.io/marathon-envs){:target="_blank"}. Later, it  was succeded by [Modular Agents](https://github.com/Balint-H/modular-agents){:target="_blank"}  a more mature framework based on MuJoCo, developed with Balint Hodossy.
+
+* Paper, data and scripts for the evaluation of attention in VR can be found on  <a href="https://joanllobera.github.io/attention-vr/" target="_blank" title="Attention in VR">this repository</a>.
+
+
+* Paper, data and scripts to analyse a method to optimise VR based on reinforcement learning can be found on 
+  <a href="https://github.com/joanllobera/kucuktutuncu_et_al" target="_blank" title="RL for VR optimisation">this repository</a>.
+
 
 ### Startups
 
@@ -59,7 +78,7 @@ I have created two companies.
 
 ### Hobbies
 
-When I have free time I like [making music](https://joanllobera.bandcamp.com){:target="_blank"} and writing short stories (*examples coming soon*). When I had more free time I also explored [shooting short movies](https://www.youtube.com/watch?v=k1vnQN5SCyc){:target="_blank"} and writing [movie scripts](/files/Despues-de-Alba.pdf){:target="_blank"}.  Occasionally I also spend time doing photos.
+When I have free time I like [making music](https://joanllobera.bandcamp.com){:target="_blank"} and writing short stories, mainly in catalan (some examples from back in 2009 in [this pdf](/files/12-contes-i-un-prefaci.pdf){:target="_blank"} ). When I had more free time I also explored [shooting short movies](https://www.youtube.com/watch?v=k1vnQN5SCyc){:target="_blank"} and writing [movie scripts](/files/Despues-de-Alba.pdf){:target="_blank"}.  Occasionally I also spend time doing photos.
 <div class="gallery"><a href="./images/perso/revolucio_cuba2 170.jpg" title="La moral de la revolución"> <img class="thumbnail-photo" src="images/perso/moral_revo_thumb.jpg" alt="La moral de la revolución." /> </a> 
 
 <a href="./images/perso/vaca_IMG_0014_medium.jpg" title="Una vaca"><img class="thumbnail-photo" src="images/perso/vaca_thumb.jpg" alt="Una vaca mirant a càmera." /></a>
