@@ -56,8 +56,10 @@ alexa_site_verification  :
 yandex_site_verification :
 
 # Social Sharing
-twitter:
-  username               : joanllobera
+#twitter:
+#  username               : joanllobera
+bluesky:
+  username               : joanllobera.bsky.social
 facebook:
   username               :
   app_id                 :
@@ -109,7 +111,8 @@ author:
   stackoverflow    : # http://stackoverflow.com/users/123456/username
   steam            :
   tumblr           :
-  twitter          : "joanllobera"
+  #twitter          : "joanllobera"
+  bluesky         : "joanllobera.bsky.social"
   vine             :
   weibo            :
   xing             :
